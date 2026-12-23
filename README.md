@@ -6,7 +6,7 @@ Photographs real 3D objects and redraws them by hand, as a still or live.
 
 The demo is a postcard booth with a 3D lighthouse.
 
-**[See it moving and read the guide](https://claude.ai/artifact/SzBFzU7QzjyhRjT73rabr7#sketch-camera)**
+**[See it moving and read the guide](https://khesir-tech-art-packs.vercel.app/#sketch-camera)**
 
 ## Looks
 
