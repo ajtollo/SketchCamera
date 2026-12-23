@@ -1,0 +1,1 @@
+{ "name": "SketchCamera.Demo", "references": ["SketchCamera", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"] }

@@ -1,0 +1,1 @@
+{ "name": "SketchCamera.Editor", "references": ["SketchCamera", "SketchCamera.Demo", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"], "includePlatforms": ["Editor"] }
